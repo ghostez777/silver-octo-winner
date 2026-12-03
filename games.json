@@ -1,6 +1,13 @@
 [
   
   {
+    "id": "cgf",
+    "name": "Cat Goes Fishing",
+    "html": "games/catfish/index.html",
+    "thumb": "thumbs/mss.png"
+  },
+  
+  {
     "id": "absw1",
     "name": "Angry Birds Star Wars 1",
     "html": "games/angrybirdsw1/AngryBirdsBlackFacebook.swf",
