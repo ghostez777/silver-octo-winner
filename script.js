@@ -106,21 +106,18 @@ function setupGameSaveBridge() {
   window.addEventListener("message", (event) => {
     if (event.origin !== location.origin) return;
     const data = event.data;
-    if (!data || data.type !== "gamehub-storage-save") return;
-    if (!state.currentGame || data.gameId !== state.currentGame.id) return;
-    if (!window.gameHubCloudSaves) return;
+    if (!data || !state.currentGame || data.gameId !== state.currentGame.id) return;
 
-    const storage = data.storage;
-    if (!storage || typeof storage !== "object") return;
+    if (data.type === "gamehub-idb-touch") {
+      // Remember which IndexedDB records belong to this game.
+      window.GameHubIDBSaves?.track(data.gameId, data.db, data.store, data.key);
+      return;
+    }
 
-    window.gameHubCloudSaves.saveGame(data.gameId, "autosave", {
-      version: 1,
-      type: "localStorage",
-      savedAt: new Date().toISOString(),
-      storage
-    }).catch((error) => {
-      console.warn("[GameHub Save] Bridge autosave failed:", error);
-    });
+    if (data.type !== "gamehub-storage-save") return;
+    // The hub shares the game's storage (same website), so it reads the
+    // localStorage and IndexedDB data itself and saves both together.
+    saveCurrentGameAutosave(data.gameId);
   });
 
   // Save when the tab is backgrounded/closed. This complements the in-game
@@ -147,7 +144,7 @@ function injectGameSaveBridge(frame, gameId) {
 
     const script = doc.createElement("script");
     script.id = "gamehub-save-bridge";
-    script.src = new URL("lib/game-save-bridge.js", document.baseURI).href;
+    script.src = new URL("lib/game-save-bridge.js?v=20261203-1", document.baseURI).href;
     doc.head.appendChild(script);
     // Capture the initial state after the bridge is installed as well.
     setTimeout(() => saveCurrentGameAutosave(gameId), 250);
@@ -446,6 +443,7 @@ async function launchGame(game) {
     ).href;
     frame.style.display = "block";
     frame.onload = () => injectGameSaveBridge(frame, game.id);
+    window.GameHubTouch?.attach(game, "iframe", frame);
     modal.classList.add("open");
     document.body.classList.add("player-open");
     document.body.style.overflow = "hidden";
@@ -487,6 +485,7 @@ function openPlayer(game, url) {
   frame.src = new URL(url, document.baseURI).href;
   frame.onload = () => injectGameSaveBridge(frame, game.id);
   frame.style.display = "block";
+  window.GameHubTouch?.attach(game, "iframe", frame);
 
   // Open the fullscreen player modal.
   modal.classList.add("open");
@@ -564,6 +563,7 @@ async function openRufflePlayer(game) {
     player.style.minHeight = "0";
 
     ruffleFrame.appendChild(player);
+    window.GameHubTouch?.attach(game, "ruffle", player);
 
     const url =
       new URL(game.file, document.baseURI).href;
@@ -633,6 +633,7 @@ async function closePlayer() {
     await saveCurrentGameAutosave(state.currentGame.id);
   }
   stopGameAutosave();
+  window.GameHubTouch?.detach();
 
   const modal = $("#playerModal");
   const frame = $("#gameFrame");

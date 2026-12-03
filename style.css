@@ -1685,3 +1685,8 @@ body {
 
 /* Keep the sign-in dialog accessible above the private-site gate. */
 #authModal, #developerPanel { z-index: 10003; }
+
+/* Hide the toast until a message is shown (it covered the game controls). */
+#toast { transition: opacity .2s ease, transform .2s ease; }
+#toast:not(.show) { opacity: 0; pointer-events: none; transform: translateX(-50%) translateY(12px); }
+#toast.show { opacity: 1; }

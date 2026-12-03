@@ -26,6 +26,7 @@
  {
     "id": "hks",
     "name": "Hollow Knight Silksong",
+    "touchControls": "arrows",
     "html": "games/hollow-knight-silksong.html",
     "thumb": "thumbs/hkss.png"
   },
@@ -142,12 +143,14 @@
   {
     "id": "bobtherobber",
     "name": "Bob the Robber",
+    "touchControls": { "pad": "arrows", "buttons": ["Space", "Enter", "Escape"] },
     "file": "games/bobtherobber.swf",
     "thumb": "thumbs/bobtherobber.png"
   },
   {
     "id": "bobtherobber2",
     "name": "Bob the Robber 2",
+    "touchControls": { "pad": "arrows", "buttons": ["Space", "Enter", "Escape"] },
     "file": "games/bobtherobber2.swf",
     "thumb": "thumbs/bobtherobber2.png"
   },
@@ -244,7 +247,8 @@
   {
     "id": "happywheels",
     "name": "Happy Wheels",
-    "file": "games/happywheels.swf",
+    "touchControls": { "pad": "arrows", "buttons": ["Space", "ShiftLeft", "ControlLeft", "KeyZ", "Enter", "Escape"] },
+    "file": "games/happyWheels.swf",
     "thumb": "thumbs/happywheels.png"
   },
   {
@@ -280,6 +284,7 @@
   {
     "id": "html_fnf",
     "name": "Friday Night Funkin'",
+    "touchControls": { "pad": "arrows", "buttons": ["Enter", "Escape"] },
     "html": "games/fnf/docs/index.html",
     "thumb": "thumbs/fnf.png"
   },
@@ -352,6 +357,7 @@
   {
     "id": "tboi",
     "name": "The Binding of Isaac",
+    "touchControls": { "pad": "wasd", "buttons": ["ArrowUp", "ArrowLeft", "ArrowRight", "ArrowDown", "Space", "KeyE"] },
     "file": "games/TBOI.swf",
     "thumb": "thumbs/TBOI.png"
   },
@@ -388,12 +394,14 @@
   {
     "id": "templerun",
     "name": "Temple Run",
+    "touchControls": "arrows",
     "html": "games/templerun/index.html",
     "thumb": "thumbs/templerun.png"
   },
   {
     "id": "tetris",
     "name": "Tetris",
+    "touchControls": "arrows",
     "html": "games/20-Tetris-Game/index.html",
     "thumb": "thumbs/tetris.png"
   },
@@ -418,18 +426,20 @@
   {
     "id": "yohoho",
     "name": "Yohoho.io",
-    "html": "games/yohoho/index.html",
+    "html": "games/yohohoio.html",
     "thumb": "thumbs/yohoho.png"
   },
   {
     "id": "parkingfury",
     "name": "Parking Fury",
+    "touchControls": "arrows",
     "html": "games/parkingfury.html",
     "thumb": "thumbs/parkingfury.png"
   },
   {
     "id": "parkingfury2",
     "name": "Parking Fury 2",
+    "touchControls": "arrows",
     "html": "games/parkingfury2.html",
     "thumb": "thumbs/parkingfury2.png"
   },
@@ -442,6 +452,7 @@
   {
     "id": "polytrack",
     "name": "Polytrack",
+    "touchControls": "arrows",
     "html": "games/polytrack.html",
     "thumb": "thumbs/polytrack.png"
   },
@@ -562,6 +573,7 @@
   {
     "id": "d-s",
     "name": "Death Soul",
+    "touchControls": "arrows",
     "html": "games/death-soul/index.html",
     "thumb": "thumbs/d-s.png"
   },
@@ -574,6 +586,7 @@
   {
     "id": "exo",
     "name": "Exo",
+    "touchControls": "arrows",
     "html": "games/exo/index.html",
     "thumb": "thumbs/exo.png"
   },
@@ -622,6 +635,7 @@
   {
     "id": "ovo",
     "name": "OvO",
+    "touchControls": "arrows",
     "html": "games/ovo.html",
     "thumb": "thumbs/ovo.png"
   },
@@ -634,6 +648,7 @@
   {
     "id": "ovo2",
     "name": "OvO 2",
+    "touchControls": "arrows",
     "html": "games/ovo2.html",
     "thumb": "thumbs/ovo2.png"
   },
@@ -664,6 +679,7 @@
   {
     "id": "meat-boy",
     "name": "Meat Boy",
+    "touchControls": "arrows",
     "html": "games/meat-boy/index.html",
     "thumb": "thumbs/meat-boy.png"
   },
@@ -720,7 +736,7 @@
   {
     "id": "fnafs",
     "name": "FNAF (fnafs)",
-    "html": "https://truffled.lol/gamefile/fnafs.html"
+    "html": "games/fnafs.html"
   },
   {
     "id": "fnaf4-upload",
@@ -740,7 +756,7 @@
   {
     "id": "fnafu",
     "name": "Ultimate Custom Night",
-    "html": "https://truffled.lol/gamefile/fnafu.html"
+    "html": "games/fnafu.html"
   },
   {
     "id": "fnaf-upload",
@@ -750,7 +766,7 @@
   {
     "id": "survivor-upload",
     "name": "Survivor",
-    "html": "https://truffled.lol/gamefile/survivor.html"
+    "html": "games/survivor.html"
   },
   {
     "id": "thkill",
@@ -765,7 +781,7 @@
   {
     "id": "pvs",
     "name": "Plants vs Zombies",
-    "html": "https://truffled.lol/gamefile/pvs.html"
+    "file": "https://cdn.jsdelivr.net/gh/sasa24s/Sphere-compile@95d1d98dc38a920d02e6bbcf61620501b2bacfcb/tables/pvz_9_15.swf"
   },
   {
     "id": "jetpackjoyride-upload",

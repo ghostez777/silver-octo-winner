@@ -29,5 +29,37 @@
         </section>
     <script src="js/cell.js"></script>
     <script src="js/main.js"></script>
+    <script>
+    // GameHub touch support: press and hold a square to place or remove a flag
+    // (the same as Shift + Click on a computer).
+    (function () {
+      var board = document.getElementById('board');
+      var timer = null, held = false, sx = 0, sy = 0;
+      board.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1) return;
+        var t = e.touches[0], target = e.target;
+        sx = t.clientX; sy = t.clientY; held = false;
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          held = true;
+          if (navigator.vibrate) navigator.vibrate(30);
+          target.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, shiftKey: true }));
+        }, 450);
+      }, { passive: true });
+      board.addEventListener('touchmove', function (e) {
+        var t = e.touches[0];
+        if (Math.abs(t.clientX - sx) > 10 || Math.abs(t.clientY - sy) > 10) clearTimeout(timer);
+      }, { passive: true });
+      board.addEventListener('touchend', function (e) {
+        clearTimeout(timer);
+        if (held) { e.preventDefault(); held = false; }
+      });
+      board.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      var tip = document.getElementById('clock');
+      if (tip && window.matchMedia && matchMedia('(pointer: coarse)').matches) {
+        tip.innerHTML = '<em>"Press and hold"</em> to toggle <img src="images/flag.png">';
+      }
+    })();
+    </script>
 </body>
 </html>
