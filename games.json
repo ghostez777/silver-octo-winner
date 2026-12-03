@@ -1,5 +1,119 @@
 [
   {
+    "id": "subway-surfers",
+    "name": "Subway Surfers",
+    "html": "games/subway-surfers.html",
+    "thumb": "thumbs/subway-surfers.jpg"
+  },
+  {
+    "id": "retro-bowl",
+    "name": "Retro Bowl",
+    "html": "games/retro-bowl/index.html",
+    "thumb": "thumbs/retro-bowl.jpg"
+  },
+  {
+    "id": "drive-mad",
+    "name": "Drive Mad",
+    "html": "games/drive-mad.html",
+    "thumb": "thumbs/drive-mad.jpg"
+  },
+  {
+    "id": "basket-random",
+    "name": "Basket Random",
+    "html": "games/basket-random/index.html",
+    "thumb": "thumbs/basket-random.jpg"
+  },
+  {
+    "id": "eggy-car",
+    "name": "Eggy Car",
+    "html": "games/eggy-car.html",
+    "thumb": "thumbs/eggy-car.jpg"
+  },
+  {
+    "id": "geometry-dash",
+    "name": "Geometry Dash",
+    "html": "games/geometry-dash.html",
+    "thumb": "thumbs/geometry-dash.jpg"
+  },
+  {
+    "id": "hill-climb-racing",
+    "name": "Hill Climb Racing",
+    "html": "games/hill-climb-racing.html",
+    "thumb": "thumbs/hill-climb-racing.jpg"
+  },
+  {
+    "id": "slice-master",
+    "name": "Slice Master",
+    "html": "games/slice-master.html",
+    "thumb": "thumbs/slice-master.jpg"
+  },
+  {
+    "id": "helix-jump",
+    "name": "Helix Jump",
+    "html": "games/helix-jump.html",
+    "thumb": "thumbs/helix-jump.jpg"
+  },
+  {
+    "id": "tomb-of-the-mask",
+    "name": "Tomb of the Mask",
+    "html": "games/tomb-of-the-mask.html",
+    "thumb": "thumbs/tomb-of-the-mask.jpg"
+  },
+  {
+    "id": "block-blast",
+    "name": "Block Blast",
+    "html": "games/block-blast.html",
+    "thumb": "thumbs/block-blast.jpg"
+  },
+  {
+    "id": "rooftop-snipers",
+    "name": "Rooftop Snipers",
+    "html": "games/rooftop-snipers.html",
+    "thumb": "thumbs/rooftop-snipers.jpg"
+  },
+  {
+    "id": "drift-boss",
+    "name": "Drift Boss",
+    "html": "games/drift-boss.html",
+    "thumb": "thumbs/drift-boss.jpg"
+  },
+  {
+    "id": "moto-x3m",
+    "name": "Moto X3M",
+    "html": "games/moto-x3m.html",
+    "thumb": "thumbs/moto-x3m.jpg"
+  },
+  {
+    "id": "going-balls",
+    "name": "Going Balls",
+    "html": "games/going-balls.html",
+    "thumb": "thumbs/going-balls.jpg"
+  },
+  {
+    "id": "knife-hit",
+    "name": "Knife Hit",
+    "html": "games/knife-hit.html",
+    "thumb": "thumbs/knife-hit.jpg"
+  },
+  {
+    "id": "bowmasters",
+    "name": "Bowmasters",
+    "html": "games/bowmasters.html",
+    "thumb": "thumbs/bowmasters.jpg"
+  },
+  {
+    "id": "soccer-random",
+    "name": "Soccer Random",
+    "html": "games/soccer-random.html",
+    "thumb": "thumbs/soccer-random.jpg"
+  },
+  {
+    "id": "happy-glass",
+    "name": "Happy Glass",
+    "html": "games/happy-glass.html",
+    "thumb": "thumbs/happy-glass.jpg"
+  },
+  {
     "id": "brotato",
     "name": "Brotato",
     "html": "games/brotato/index.html",
