@@ -1,6 +1,12 @@
 [
   
   {
+    "id": "mspp",
+    "name": "Minesweeper Plus",
+    "html": "games/mineswepplus/MinesweeperPlus.html",
+    "thumb": "thumbs/mss.png"
+  },
+  {
     "id": "cgf",
     "name": "Cat Goes Fishing",
     "html": "games/catfish/index.html",
