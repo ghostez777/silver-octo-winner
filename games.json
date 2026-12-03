@@ -1,5 +1,11 @@
 [
   {
+    "id": "brotato",
+    "name": "Brotato",
+    "html": "games/brotato/index.html",
+    "thumb": "thumbs/brotato.png"
+  },
+  {
     "id": "abclassic",
     "name": "Angry Birds",
     "html": "games/angrybirds/index.html",
