@@ -423,6 +423,15 @@ function renderCards(container, games, emptyMessage) {
 }
 
 async function launchGame(game) {
+  // Some games (e.g. the Angry Birds ports) need cross-origin isolation,
+  // which only works when they are the top-level page, not inside an iframe.
+  if (game.newTab && game.html) {
+    const url = new URL(game.html, document.baseURI);
+    const tab = window.open(url.href, "_blank");
+    if (!tab) showToast("Allow pop-ups for this site to open " + (game.name || "this game") + ".");
+    return;
+  }
+
   state.currentGame = game;
 
   // Restore this game's autosave before its document starts.

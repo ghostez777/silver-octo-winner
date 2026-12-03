@@ -1,4 +1,45 @@
 [
+  {
+    "id": "abclassic",
+    "name": "Angry Birds",
+    "html": "games/angrybirds/index.html",
+    "thumb": "thumbs/ab-classic.png",
+    "newTab": true
+  },
+  {
+    "id": "abrio",
+    "name": "Angry Birds Rio",
+    "html": "games/angrybirdsrio/index.html",
+    "thumb": "thumbs/ab-rio.jpg",
+    "newTab": true
+  },
+  {
+    "id": "abseasons",
+    "name": "Angry Birds Seasons",
+    "html": "games/angrybirdsseasons/index.html",
+    "thumb": "thumbs/ab-seasons.jpg",
+    "newTab": true
+  },
+  {
+    "id": "abspace",
+    "name": "Angry Birds Space",
+    "html": "games/angrybirdsspace/index.html",
+    "thumb": "thumbs/ab-space.png",
+    "newTab": true
+  },
+  {
+    "id": "absw2",
+    "name": "Angry Birds Star Wars II",
+    "html": "games/angrybirdssw2/index.html",
+    "thumb": "thumbs/ab-starwars2.jpg",
+    "newTab": true
+  },
+  {
+    "id": "ab2",
+    "name": "Angry Birds 2",
+    "html": "games/angrybirds2/index.html",
+    "thumb": "thumbs/ab-2.webp"
+  },
   
   {
     "id": "mspp",
@@ -17,7 +58,7 @@
     "id": "absw1",
     "name": "Angry Birds Star Wars 1",
     "html": "games/angrybirdsw1/index.html",
-    "thumb": "thumbs/mss.png"
+    "thumb": "thumbs/ab-starwars.jpg"
   },
   {
     "id": "mines",
